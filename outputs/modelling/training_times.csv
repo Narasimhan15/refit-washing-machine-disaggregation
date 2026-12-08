@@ -1,0 +1,3 @@
+model,number_of_features,fit_and_predict_seconds
+current_power_only,1,5.2150254320000045
+recent_history,20,8.640102315000036

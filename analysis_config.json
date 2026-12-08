@@ -1,0 +1,23 @@
+{
+  "start_UTC": "2014-06-01T00:00:00+00:00",
+  "end_UTC_exclusive": "2014-12-01T00:00:00+00:00",
+  "washing_machine_channels": {
+    "1": "Appliance5",
+    "2": "Appliance2",
+    "6": "Appliance2",
+    "9": "Appliance3"
+  },
+  "train_houses": [
+    1,
+    2
+  ],
+  "validation_house": 6,
+  "test_house": 9,
+  "min_readings_per_minute": 3,
+  "on_threshold_W": 20,
+  "max_pause_minutes": 5,
+  "min_duration_minutes": 10,
+  "min_active_minutes": 5,
+  "main_analysis_excludes_Issues": false,
+  "random_seed": 42
+}

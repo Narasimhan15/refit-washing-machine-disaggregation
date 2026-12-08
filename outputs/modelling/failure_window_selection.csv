@@ -1,0 +1,3 @@
+case,start_UTC,end_UTC_exclusive,scored_minutes,error_energy_Wh
+false_positive_Wh,2014-10-21 00:00:00+00:00,2014-10-21 02:00:00+00:00,120,533.3903220386586
+underestimated_active_Wh,2014-09-30 16:00:00+00:00,2014-09-30 18:00:00+00:00,120,1190.2203717775653
