@@ -1,0 +1,11 @@
+# Source data and generated intermediate files
+data/
+*.parquet
+*.joblib
+*.7z
+*.zip
+
+# Local and notebook cache files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
